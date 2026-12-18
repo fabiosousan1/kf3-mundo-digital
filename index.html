@@ -1,410 +1,144 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KF3 Mundo Digital | Redes sociais, growth marketing, tráfego local e IA no WhatsApp</title>
-<meta name="description" content="KF3 Mundo Digital, em São José dos Campos e todo o Brasil. Redes sociais com estratégia, growth marketing, gestão de tráfego local e resposta automática com IA no WhatsApp para sua empresa ser encontrada, chamada e respondida rápido.">
-<meta property="og:title" content="KF3 Mundo Digital">
-<meta property="og:description" content="Sua empresa aparece no Instagram, mas o cliente fecha com o concorrente? Redes sociais, growth, tráfego local e IA no WhatsApp.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300d4b8'/%3E%3Cstop offset='1' stop-color='%230b2a6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='24' font-weight='800' fill='white' text-anchor='middle'%3EKF3%3C/text%3E%3C/svg%3E">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KF3 Mundo Digital | Tecnologia, Empreendedorismo e Educação</title>
+<meta name="description" content="KF3 Mundo Digital: casa de marcas em tecnologia, empreendedorismo e educação. Social media, growth marketing, tráfego local e IA no WhatsApp.">
 <style>
-:root{
-  --bg:#050b1d; --bg2:#08122b; --card:rgba(255,255,255,.045); --card2:rgba(255,255,255,.07);
-  --line:rgba(255,255,255,.10); --text:#f2f6ff; --muted:#a9b7d6; --teal:#00d4b8; --teal2:#00b39b;
-  --gold:#e8b64c; --blue:#2f6bff; --radius:22px; --max:1160px;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
-.glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:
-  radial-gradient(700px 420px at 85% -5%,rgba(0,212,184,.20),transparent 60%),
-  radial-gradient(800px 500px at -10% 30%,rgba(47,107,255,.18),transparent 60%),
-  radial-gradient(600px 400px at 50% 110%,rgba(232,182,76,.10),transparent 60%)}
-header,main,footer{position:relative;z-index:1}
-/* Header */
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(5,11,29,.78);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.02em}
-.logo-mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--teal),#0b2a6b);display:grid;place-items:center;font-size:15px;color:#fff;box-shadow:0 10px 28px rgba(0,212,184,.35)}
-.logo small{display:block;font-weight:600;color:var(--muted);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
-.menu{display:flex;gap:26px;font-size:15px;color:var(--muted);font-weight:600}
-.menu a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--teal),var(--teal2));color:#03251f;font-weight:800;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;font-size:16px;box-shadow:0 14px 34px rgba(0,212,184,.30);transition:transform .18s ease,box-shadow .18s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 20px 44px rgba(0,212,184,.40)}
-.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
-.btn-ghost:hover{border-color:var(--teal)}
-.btn-sm{padding:11px 20px;font-size:15px}
-/* Hero */
-.hero{padding:84px 0 70px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(0,212,184,.45);color:var(--teal);background:rgba(0,212,184,.08);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-h1{font-size:clamp(36px,6vw,64px);line-height:1.06;letter-spacing:-.02em;margin:22px 0 18px;max-width:900px}
-h1 .hl{background:linear-gradient(92deg,var(--teal),#7de9d8 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:760px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 18px}
-.hero-note{color:var(--muted);font-size:14px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
-.phone{background:linear-gradient(180deg,#0d1a3d,#08122b);border:1px solid var(--line);border-radius:34px;padding:20px;box-shadow:0 34px 80px rgba(0,0,0,.55);max-width:380px;margin-left:auto;width:100%}
-.phone-head{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.phone-head .avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#0b2a6b);display:grid;place-items:center;font-weight:900;font-size:13px}
-.phone-head b{font-size:15px}.phone-head span{display:block;color:var(--teal);font-size:12px;font-weight:700}
-.chat{padding:16px 2px 4px;display:flex;flex-direction:column;gap:10px;font-size:14px}
-.bubble{max-width:86%;padding:11px 14px;border-radius:16px;line-height:1.45}
-.bubble.in{background:rgba(255,255,255,.08);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
-.bubble.out{background:linear-gradient(135deg,rgba(0,212,184,.28),rgba(0,212,184,.14));border:1px solid rgba(0,212,184,.4);border-bottom-right-radius:4px;align-self:flex-end}
-.bubble small{display:block;color:var(--muted);font-size:11px;margin-top:5px;text-align:right}
-.tag-ia{align-self:flex-end;font-size:11px;font-weight:800;color:var(--teal);letter-spacing:.06em;text-transform:uppercase}
-/* Sections */
-section{padding:74px 0}
-.sec-head{max-width:780px;margin-bottom:40px}
-h2{font-size:clamp(28px,4.4vw,44px);line-height:1.12;letter-spacing:-.015em;margin:14px 0 12px}
-.sec-head p{color:var(--muted);font-size:17px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .2s ease,border-color .2s ease,background .2s ease}
-.card:hover{transform:translateY(-4px);border-color:rgba(0,212,184,.5);background:var(--card2)}
-.icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:rgba(0,212,184,.12);border:1px solid rgba(0,212,184,.35);margin-bottom:18px}
-.icon svg{width:26px;height:26px;stroke:var(--teal);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-size:20px;margin-bottom:10px}
-.card p{color:var(--muted);font-size:15.5px}
-.card ul{list-style:none;margin-top:16px;display:grid;gap:9px;color:var(--muted);font-size:15px}
-.card ul li{padding-left:26px;position:relative}
-.card ul li::before{content:"";position:absolute;left:0;top:8px;width:14px;height:8px;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg)}
-.card.featured{border-color:rgba(232,182,76,.55);background:linear-gradient(180deg,rgba(232,182,76,.08),rgba(255,255,255,.03))}
-.card.featured .icon{background:rgba(232,182,76,.12);border-color:rgba(232,182,76,.45)}
-.card.featured .icon svg{stroke:var(--gold)}
-.badge{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(232,182,76,.5);padding:4px 10px;border-radius:999px;margin-bottom:14px}
-/* Steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
-.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative}
-.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-size:34px;font-weight:900;background:linear-gradient(92deg,var(--teal),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:12px}
-.step h3{font-size:18px;margin-bottom:8px}
-.step p{color:var(--muted);font-size:15px}
-/* Brands */
-.brand-card{display:flex;flex-direction:column}
-.brand-card .role{font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
-.brand-card a.more{margin-top:auto;padding-top:20px;font-weight:800;color:var(--teal)}
-.brand-card a.more:hover{text-decoration:underline}
-/* Founder */
-.founder{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px}
-.founder img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid rgba(0,212,184,.6);box-shadow:0 18px 44px rgba(0,0,0,.5)}
-.founder h3{font-size:26px;margin-bottom:6px}
-.founder .role{color:var(--teal);font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
-.founder p{color:var(--muted)}
-/* FAQ */
-.faq{display:grid;gap:14px;max-width:860px}
-details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
-summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--teal);font-size:22px;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);margin-top:12px}
-/* CTA */
-.cta{background:linear-gradient(135deg,rgba(0,212,184,.16),rgba(47,107,255,.14) 55%,rgba(232,182,76,.12));border:1px solid rgba(0,212,184,.4);border-radius:32px;padding:52px 40px;text-align:center}
-.cta h2{max-width:720px;margin-left:auto;margin-right:auto}
-.cta p{color:var(--muted);max-width:640px;margin:0 auto 28px;font-size:17px}
-footer{border-top:1px solid var(--line);padding:44px 0 96px;color:var(--muted);font-size:14.5px}
-.foot{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
-.foot a:hover{color:#fff}
-.foot nav{display:flex;gap:20px;flex-wrap:wrap}
-/* Floating WhatsApp */
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 16px 38px rgba(0,0,0,.5);transition:transform .18s ease}
-.wa-float:hover{transform:scale(1.07)}
-.wa-float svg{width:30px;height:30px;fill:#fff}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
-.reveal.on{opacity:1;transform:none}
-@media(max-width:920px){
-  .menu{display:none}
-  .hero-grid{grid-template-columns:1fr}
-  .phone{margin:8px auto 0}
-  .grid3,.steps{grid-template-columns:1fr 1fr}
-}
-@media(max-width:620px){
-  .grid3,.grid2,.steps{grid-template-columns:1fr}
-  .hero{padding:54px 0 48px}
-  section{padding:52px 0}
-  .founder{grid-template-columns:1fr;text-align:center;justify-items:center;padding:30px 24px}
-  .cta{padding:38px 24px}
-  .btn{width:100%;justify-content:center}
-  .nav .btn{width:auto}
-}
-</style>
-</head>
-<body>
-<div class="glow" aria-hidden="true"></div>
+@font-face{font-family:Anton;src:url(Anton.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Mont;src:url(Montserrat-ExtraBold.ttf) format('truetype');font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:#050607;color:#f5f1e8;font-family:Mont,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(16px);background:rgba(5,6,7,.72);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center}.brand img{width:44px;height:44px;border-radius:12px;object-fit:cover}
+.brand b{font-family:Anton;font-size:24px;letter-spacing:1px}.brand span{display:block;font-size:9px;letter-spacing:3px;color:#c9a86a}
+.navlinks{display:flex;gap:28px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#d8d2c4}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#ff7a1a,#ffb347);color:#140a00;padding:15px 24px;border-radius:999px;font-weight:800;box-shadow:0 12px 40px rgba(255,122,26,.35);position:relative;overflow:hidden;transition:.3s}
+.cta:hover{transform:translateY(-3px)}.cta:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+@keyframes shine{0%,60%{left:-80%}100%{left:130%}}
+.hero{min-height:100svh;padding:150px 0 90px;position:relative;display:flex;align-items:center;background:radial-gradient(900px 500px at 85% 10%,rgba(255,122,26,.22),transparent 60%),radial-gradient(700px 500px at 0% 90%,rgba(201,168,106,.14),transparent 60%),linear-gradient(180deg,#050607,#0a0b0d)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse at 50% 35%,#000 30%,transparent 75%)}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-24px)}}
+.eyebrow{color:#ffb347;letter-spacing:4px;font-size:11px;text-transform:uppercase;margin-bottom:22px}
+h1{font-family:Anton;font-weight:400;font-size:clamp(52px,9vw,118px);line-height:.94;text-transform:uppercase;max-width:900px}
+h1 .line{display:block;overflow:hidden}h1 .line span{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+h1 .line:nth-child(2) span{animation-delay:.15s}h1 .line:nth-child(3) span{animation-delay:.3s}
+@keyframes rise{from{transform:translateY(110%)}to{transform:none}}
+.grad{background:linear-gradient(90deg,#ff7a1a,#ffd28a,#ff7a1a);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:grad 4s linear infinite}
+@keyframes grad{to{background-position:200%}}
+.lead{margin:28px 0 34px;max-width:640px;color:#cfc9ba;font-size:clamp(16px,2.4vw,20px);line-height:1.65;font-family:system-ui}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;position:relative;z-index:2}
+.phone{background:linear-gradient(160deg,#17191d,#0c0d10);border:1px solid rgba(255,255,255,.14);border-radius:34px;padding:22px;box-shadow:0 40px 100px rgba(0,0,0,.6);animation:float 6s ease-in-out infinite}
+.phone h3{font-size:14px}.online{color:#25d366;font-size:11px;margin:4px 0 18px}
+.msg{max-width:86%;padding:13px 15px;border-radius:18px;margin:10px 0;font-family:system-ui;font-size:14px;line-height:1.45;opacity:0;transform:translateY(14px);animation:pop .6s forwards}
+.msg.in{background:#22262d;border-bottom-left-radius:4px}.msg.out{background:#075e54;margin-left:auto;border-bottom-right-radius:4px}
+.msg:nth-child(3){animation-delay:.6s}.msg:nth-child(4){animation-delay:1.8s}.msg:nth-child(5){animation-delay:3s}.msg:nth-child(6){animation-delay:4.2s}
+@keyframes pop{to{opacity:1;transform:none}}
+.typing{display:inline-flex;gap:5px}.typing i{width:7px;height:7px;border-radius:50%;background:#fff;animation:blink 1s infinite}.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes blink{50%{opacity:.25;transform:translateY(-3px)}}
+.ticker{border-block:1px solid rgba(255,255,255,.1);padding:20px 0;overflow:hidden;white-space:nowrap;background:#08090b}
+.ticker div{display:inline-block;animation:tick 26s linear infinite;font-family:Anton;font-size:26px;letter-spacing:2px;color:#8f887a}
+.ticker b{color:#ff8c2e;font-weight:400}@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:110px 0}.kicker{color:#c9a86a;letter-spacing:4px;font-size:11px;text-transform:uppercase;margin-bottom:18px}
+h2{font-family:Anton;font-weight:400;font-size:clamp(38px,6vw,68px);line-height:1.02;text-transform:uppercase;max-width:820px}
+.sub{color:#bdb6a6;font-family:system-ui;line-height:1.7;max-width:680px;margin-top:20px;font-size:17px}
+.reveal{opacity:0;transform:translateY(42px);transition:1s cubic-bezier(.2,.8,.2,1)}.reveal.on{opacity:1;transform:none}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.1);border-radius:26px;padding:34px;transition:.4s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-8px);border-color:rgba(255,140,46,.55)}
+.card .num{font-family:Anton;font-size:54px;color:transparent;-webkit-text-stroke:1px #c9a86a}
+.card h3{font-family:Anton;font-weight:400;font-size:27px;text-transform:uppercase;margin:18px 0 12px}
+.card p,.card li{color:#c7c0b0;font-family:system-ui;line-height:1.65;font-size:15px}
+.card ul{list-style:none;margin-top:16px}.card li{padding:9px 0;border-top:1px solid rgba(255,255,255,.08)}
+.card li:before{content:"— ";color:#ff8c2e}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:54px}
+.manifesto{background:linear-gradient(135deg,#120d08,#050607 60%);border-block:1px solid rgba(201,168,106,.25);text-align:center}
+.manifesto h2{margin:auto}.manifesto .sub{margin:24px auto 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px}
+.step{padding:28px;border-top:2px solid #2a2d33;transition:.4s}.step:hover{border-color:#ff8c2e;transform:translateY(-6px)}
+.step b{color:#ff8c2e;font-family:Anton;font-size:20px}.step h3{margin:14px 0 10px;font-size:17px}.step p{color:#bdb6a6;font-family:system-ui;line-height:1.6;font-size:14px}
+.faq{max-width:820px;margin:50px auto 0}details{border-bottom:1px solid rgba(255,255,255,.12);padding:22px 4px}
+summary{cursor:pointer;font-size:17px;list-style:none}summary:after{content:"+";float:right;color:#ff8c2e;font-size:24px}
+details p{color:#bdb6a6;font-family:system-ui;line-height:1.7;margin-top:14px}
+.final{text-align:center;background:radial-gradient(700px 400px at 50% 0%,rgba(255,122,26,.2),transparent 65%)}
+.final h2{margin:auto}.final .cta{margin-top:36px;font-size:17px;padding:19px 34px}
+footer{padding:44px 0 110px;border-top:1px solid rgba(255,255,255,.09);color:#8f887a;font-family:system-ui;font-size:13px}
+.fixed{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;display:none}.fixed a{display:block;text-align:center}
+@media(max-width:820px){.navlinks{display:none}.hero-grid,.pillars,.services,.steps{grid-template-columns:1fr}.hero{padding-top:120px}.phone{max-width:420px}.fixed{display:block}section{padding:78px 0}header .cta{padding:11px 16px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.msg{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#"><img src="logo-kf3.png" alt="KF3"><span><b>KF3</b><span>MUNDO DIGITAL</span></span></a>
+<nav class="navlinks"><a href="#casa">A casa</a><a href="#servicos">Serviços</a><a href="#metodo">Método</a><a href="#faq">Dúvidas</a></nav>
+<a class="cta" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20quero%20conhecer%20a%20KF3%20Mundo%20Digital">Falar com a KF3</a></div></header>
 
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="#inicio" aria-label="KF3 Mundo Digital, início">
-      <span class="logo-mark">KF3</span>
-      <span>KF3 Mundo Digital<small>Tecnologia · Educação · Negócios</small></span>
-    </a>
-    <nav class="menu" aria-label="Navegação principal">
-      <a href="#servicos">Serviços</a>
-      <a href="#ia-whatsapp">IA no WhatsApp</a>
-      <a href="#marcas">Casa de marcas</a>
-      <a href="#processo">Como trabalhamos</a>
-      <a href="#faq">Perguntas</a>
-    </nav>
-    <a class="btn btn-sm" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20da%20KF3%20Mundo%20Digital%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-  </div>
-</header>
+<main>
+<div class="hero"><div class="orb" style="width:14px;height:14px;background:#ff8c2e;top:22%;right:12%"></div><div class="orb" style="width:8px;height:8px;background:#ffd28a;top:68%;left:6%;animation-delay:1.4s"></div>
+<div class="wrap hero-grid"><div>
+<p class="eyebrow">São José dos Campos · Brasil</p>
+<h1><span class="line"><span>Marcas fortes</span></span><span class="line"><span>não nascem.</span></span><span class="line"><span class="grad">São construídas.</span></span></h1>
+<p class="lead">A KF3 Mundo Digital é uma casa de marcas em tecnologia, empreendedorismo e educação. Transformamos presença digital em conversa, conversa em cliente e cliente em marca reconhecida.</p>
+<a class="cta" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20quero%20um%20diagn%C3%B3stico%20da%20minha%20empresa">Quero um diagnóstico →</a>
+</div>
+<div class="phone"><h3>Sua empresa</h3><p class="online">● online agora · resposta com IA</p>
+<div class="msg in">Boa noite! Vocês atendem amanhã? Queria saber como funciona.</div>
+<div class="msg out">Boa noite! Atendemos sim. Me conta o que você procura que já deixo tudo organizado.</div>
+<div class="msg in">Procuro para mim e minha esposa, sábado de manhã.</div>
+<div class="msg out">Perfeito. Pedido organizado e nossa equipe confirma seu horário. Posso chamar neste número?</div>
+<p style="color:#8f887a;font-size:11px;margin-top:14px;font-family:system-ui">Exemplo ilustrativo de atendimento com supervisão humana.</p></div>
+</div></div>
 
-<main id="inicio">
-  <!-- HERO -->
-  <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">São José dos Campos e todo o Brasil</span>
-        <h1>Sua empresa aparece no Instagram, mas o cliente <span class="hl">fecha com o concorrente?</span></h1>
-        <p class="lead">A KF3 Mundo Digital ajuda empresas locais a transformar rede social em conversa no WhatsApp, e conversa em cliente. Redes sociais com estratégia, growth marketing, tráfego local e resposta automática com IA no WhatsApp, trabalhando juntos.</p>
-        <div class="hero-cta">
-          <a class="btn" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Quero%20uma%20an%C3%A1lise%20da%20minha%20empresa%20para%20saber%20onde%20estou%20perdendo%20cliente." target="_blank" rel="noopener">Quero uma análise da minha empresa</a>
-          <a class="btn btn-ghost" href="#servicos">Ver os serviços</a>
-        </div>
-        <p class="hero-note">Sem promessa milagrosa. Diagnóstico primeiro, estratégia com número na mão, execução acompanhada.</p>
-      </div>
-      <div class="phone" aria-label="Exemplo ilustrativo de conversa com resposta automática no WhatsApp">
-        <div class="phone-head">
-          <span class="avatar">KF3</span>
-          <div><b>Sua empresa</b><span>online agora</span></div>
-        </div>
-        <div class="chat">
-          <div class="bubble in">Boa noite! Vocês atendem amanhã? Queria saber valores.<small>21:47</small></div>
-          <span class="tag-ia">Resposta automática com IA</span>
-          <div class="bubble out">Boa noite! Atendemos sim, das 9h às 18h. Para te passar o valor certinho, me conta: o que você procura?<small>21:47</small></div>
-          <div class="bubble in">Procuro para mim e minha esposa, sábado de manhã.<small>21:48</small></div>
-          <div class="bubble out">Perfeito. Deixei seu pedido organizado aqui e amanhã cedo nossa equipe confirma seu horário. Posso te chamar neste número?<small>21:48</small></div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="ticker"><div>TECNOLOGIA <b>◆</b> EMPREENDEDORISMO <b>◆</b> EDUCAÇÃO <b>◆</b> SOCIAL MEDIA <b>◆</b> GROWTH <b>◆</b> TRÁFEGO LOCAL <b>◆</b> IA NO WHATSAPP <b>◆</b>&nbsp;TECNOLOGIA <b>◆</b> EMPREENDEDORISMO <b>◆</b> EDUCAÇÃO <b>◆</b> SOCIAL MEDIA <b>◆</b> GROWTH <b>◆</b> TRÁFEGO LOCAL <b>◆</b> IA NO WHATSAPP <b>◆</b>&nbsp;</div></div>
 
-  <!-- SERVIÇOS -->
-  <section id="servicos">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Serviços KF3</span>
-        <h2>Três frentes para atrair. Uma IA para não perder quem chamou.</h2>
-        <p>O objetivo é simples: sua empresa encontrada, chamada e respondida rápido, todos os dias.</p>
-      </div>
-      <div class="grid2">
-        <article class="card reveal">
-          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></div>
-          <h3>1. Redes sociais com estratégia</h3>
-          <p>Conteúdo pensado para atrair cliente da sua cidade, não só curtida.</p>
-          <ul>
-            <li>Perfil profissional que passa confiança em segundos</li>
-            <li>Posts e Stories que geram conversa no Direct e no WhatsApp</li>
-            <li>Chamada clara para o cliente pedir orçamento</li>
-          </ul>
-        </article>
-        <article class="card reveal">
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-8"/><path d="M22 20H2"/></svg></div>
-          <h3>2. Growth marketing</h3>
-          <p>A gente testa, mede e melhora. Sem achismo, com número na mão.</p>
-          <ul>
-            <li>Qual post traz contato de verdade</li>
-            <li>Qual oferta gera resposta e onde o cliente desiste</li>
-            <li>Ajuste contínuo do que funciona na sua empresa</li>
-          </ul>
-        </article>
-        <article class="card reveal">
-          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></div>
-          <h3>3. Gestão de tráfego local</h3>
-          <p>Anúncio segmentado para quem está perto da sua empresa e procurando o que você vende.</p>
-          <ul>
-            <li>Instagram, Facebook e Google</li>
-            <li>Divulgação local, por bairro e cidade</li>
-            <li>Clique direto para o seu WhatsApp</li>
-          </ul>
-        </article>
-        <article class="card featured reveal">
-          <span class="badge">Implementação</span>
-          <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-4.4-7.6L21 3v5.4"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></div>
-          <h3>Resposta automática com IA no WhatsApp</h3>
-          <p>O cliente chama fora do horário e é respondido na hora, sem você ficar refém do celular.</p>
-          <ul>
-            <li>Responde dúvidas comuns em segundos</li>
-            <li>Pergunta o que o cliente precisa e qualifica o contato</li>
-            <li>Deixa tudo organizado para você fechar no horário comercial</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="casa"><div class="wrap reveal"><p class="kicker">A casa de marcas</p>
+<h2>Uma casa. Três pilares. Uma direção.</h2>
+<p class="sub">Empresas grandes não crescem por acaso: crescem com estrutura. A KF3 organiza tecnologia, negócio e conhecimento para marcas saírem do improviso.</p>
+<div class="pillars">
+<article class="card"><div class="num">01</div><h3>Tecnologia</h3><p>Ferramentas e automações que trabalham pela empresa, inclusive fora do horário comercial.</p></article>
+<article class="card"><div class="num">02</div><h3>Empreendedorismo</h3><p>Visão de dono: oferta clara, canal certo e número na mão para decidir sem achismo.</p></article>
+<article class="card"><div class="num">03</div><h3>Educação</h3><p>Conhecimento que vira execução. Quem entende o jogo, para de depender de sorte.</p></article>
+</div></div></section>
 
-  <!-- IA WHATSAPP -->
-  <section id="ia-whatsapp">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">IA no WhatsApp</span>
-        <h2>Como funciona a resposta automática na sua empresa</h2>
-        <p>Implementação feita para a realidade do seu negócio, com supervisão humana. A IA atende e organiza. Quem fecha a venda é você.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><h3>Diagnóstico</h3><p>Entendemos seus serviços, horários, perguntas mais comuns e o jeito que sua empresa já atende hoje.</p></div>
-        <div class="step reveal"><h3>Configuração</h3><p>Montamos as respostas, o roteiro de qualificação e as regras do que a IA pode e não pode responder.</p></div>
-        <div class="step reveal"><h3>Teste com você</h3><p>Você conversa com a IA como se fosse cliente, aprova o tom e ajustamos antes de entrar no ar.</p></div>
-        <div class="step reveal"><h3>No ar, com acompanhamento</h3><p>A IA responde na hora, qualifica e organiza os contatos. Revisamos as conversas e melhoramos o roteiro.</p></div>
-      </div>
-    </div>
-  </section>
+<section id="servicos" style="background:#08090b"><div class="wrap reveal"><p class="kicker">Serviços KF3</p>
+<h2>Sua empresa encontrada, chamada e respondida.</h2>
+<p class="sub">Quatro frentes trabalhando juntas para o cliente certo encontrar você, chamar no WhatsApp e ser atendido rápido.</p>
+<div class="services">
+<article class="card"><div class="num">01</div><h3>Social media</h3><p>Conteúdo com estratégia para atrair cliente, não só curtida.</p><ul><li>Perfil profissional que passa confiança</li><li>Posts e Stories que geram conversa</li><li>Chamada clara para pedir orçamento</li></ul></article>
+<article class="card"><div class="num">02</div><h3>Growth marketing</h3><p>Testar, medir e melhorar. Sem achismo, com número na mão.</p><ul><li>O que traz contato de verdade</li><li>Onde o cliente desiste</li><li>Ajuste contínuo do que funciona</li></ul></article>
+<article class="card"><div class="num">03</div><h3>Tráfego local</h3><p>Anúncio para quem está perto e procurando o que você vende.</p><ul><li>Instagram, Facebook e Google</li><li>Divulgação por bairro e cidade</li><li>Clique direto para o seu WhatsApp</li></ul></article>
+<article class="card"><div class="num">04</div><h3>IA no WhatsApp</h3><p>Resposta automática com supervisão humana. A IA organiza, você fecha.</p><ul><li>Responde dúvidas comuns em segundos</li><li>Qualifica o contato fora do horário</li><li>Deixa tudo pronto para o fechamento</li></ul></article>
+</div></div></section>
 
-  <!-- PARA QUEM É -->
-  <section>
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Para quem é</span>
-        <h2>Feito para empresa local que vive de cliente chamando</h2>
-      </div>
-      <div class="grid2">
-        <article class="card reveal">
-          <h3>É para você se</h3>
-          <ul>
-            <li>Sua empresa atende São José dos Campos, região ou todo o Brasil</li>
-            <li>Você posta, mas o WhatsApp não toca como deveria</li>
-            <li>Cliente chama à noite ou no fim de semana e some até segunda</li>
-            <li>Você quer divulgação local com estratégia, não só impulsionar post</li>
-          </ul>
-        </article>
-        <article class="card reveal">
-          <h3>Não é para você se</h3>
-          <ul>
-            <li>Você procura promessa de resultado garantido da noite para o dia</li>
-            <li>Não quer responder nem acompanhar os contatos que chegarem</li>
-            <li>Quer só curtida e seguidor, sem conversa com cliente</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="manifesto"><div class="wrap reveal"><p class="kicker">Nosso padrão</p>
+<h2>Sem promessa milagrosa.<br><span class="grad">Com método, número e execução.</span></h2>
+<p class="sub">Diagnóstico primeiro. Estratégia depois. Medição sempre. É assim que marca desconhecida vira marca reconhecida.</p></div></section>
 
-  <!-- CASA DE MARCAS -->
-  <section id="marcas">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Casa de marcas</span>
-        <h2>KF3 Mundo Digital é a empresa mãe</h2>
-        <p>Tecnologia, empreendedorismo e educação em uma casa de marcas. Cada marca com sua função, sem misturar as ofertas.</p>
-      </div>
-      <div class="grid3">
-        <article class="card brand-card reveal">
-          <span class="role">Braço de serviços</span>
-          <h3>AVORA</h3>
-          <p>Sites, landing pages e aplicativos para empresas que precisam ser encontradas no Google e transformar visita em contato.</p>
-          <a class="more" href="https://avoraweb.com.br" target="_blank" rel="noopener">Conhecer a AVORA →</a>
-        </article>
-        <article class="card brand-card reveal">
-          <span class="role">Produto educacional</span>
-          <h3>Criativo Magnético</h3>
-          <p>Formação para empresários e criadores construírem conteúdo que atrai, conversa e vende, com método e métrica.</p>
-          <a class="more" href="https://criativomagneticon1.com.br" target="_blank" rel="noopener">Conhecer o Criativo Magnético →</a>
-        </article>
-        <article class="card brand-card reveal">
-          <span class="role">Marca pessoal e embaixador</span>
-          <h3>Fábio Sousa N1</h3>
-          <p>O rosto da casa: conteúdo, mentoria e bastidores sobre negócios, marketing digital, IA, network e vendas.</p>
-          <a class="more" href="https://fabiosousan1.github.io/fabio-sousa-n1/" target="_blank" rel="noopener">Conhecer o Fábio Sousa N1 →</a>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="metodo"><div class="wrap reveal"><p class="kicker">Como trabalhamos</p>
+<h2>Do diagnóstico à conversa com o cliente</h2>
+<div class="steps">
+<div class="step"><b>01</b><h3>Diagnóstico</h3><p>Entendemos sua empresa e onde você está perdendo cliente hoje.</p></div>
+<div class="step"><b>02</b><h3>Plano sob medida</h3><p>Definimos as frentes certas para o seu momento e sua cidade.</p></div>
+<div class="step"><b>03</b><h3>Execução</h3><p>Conteúdo, campanha e automação no ar, com acompanhamento próximo.</p></div>
+<div class="step"><b>04</b><h3>Medição e ajuste</h3><p>Olhamos os números juntos e melhoramos o que traz contato.</p></div>
+</div></div></section>
 
-  <!-- PROCESSO -->
-  <section id="processo">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Como trabalhamos</span>
-        <h2>Do diagnóstico à conversa com o cliente</h2>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><h3>Conversa e diagnóstico</h3><p>Você conta da sua empresa e a gente identifica onde está perdendo cliente hoje.</p></div>
-        <div class="step reveal"><h3>Plano sob medida</h3><p>Definimos quais frentes fazem sentido agora: redes sociais, growth, tráfego local, IA no WhatsApp, ou a combinação certa.</p></div>
-        <div class="step reveal"><h3>Execução</h3><p>Conteúdo, campanha e automação entram no ar com acompanhamento próximo.</p></div>
-        <div class="step reveal"><h3>Medição e ajuste</h3><p>Olhamos os números juntos e melhoramos o que traz contato e venda.</p></div>
-      </div>
-    </div>
-  </section>
+<section id="faq" style="background:#08090b"><div class="wrap reveal"><p class="kicker">Perguntas frequentes</p><h2>Antes de chamar</h2>
+<div class="faq">
+<details><summary>Vocês atendem só São José dos Campos?</summary><p>A base é São José dos Campos, com foco em divulgação local na região e atendimento online para empresas de todo o Brasil.</p></details>
+<details><summary>A IA responde sozinha no meu WhatsApp?</summary><p>Ela responde dúvidas comuns, qualifica e organiza o contato, com regras definidas com você e supervisão humana. Fechamento de venda continua com você.</p></details>
+<details><summary>Preciso contratar todos os serviços juntos?</summary><p>Não. No diagnóstico definimos a frente certa para o seu momento: conteúdo, tráfego local, growth ou IA no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Depende do tamanho da empresa e das frentes. O primeiro passo é a conversa de diagnóstico, sem compromisso, para montar a proposta sob medida.</p></details>
+</div></div></section>
 
-  <!-- FUNDADOR -->
-  <section>
-    <div class="wrap">
-      <div class="founder reveal">
-        <img src="data:image/jpeg;base64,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" alt="Foto de Fábio Sousa, fundador da KF3 Mundo Digital" width="150" height="150" loading="lazy">
-        <div>
-          <p class="role">Fundador e embaixador</p>
-          <h3>Fábio Sousa</h3>
-          <p>Criador de conteúdo e mentor de crescimento digital, em São José dos Campos. À frente da KF3 Mundo Digital, ajuda empresários e criadores a conquistar visibilidade, construir autoridade e transformar conhecimento em oportunidades, com fé, disciplina e método.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Perguntas frequentes</span>
-        <h2>Antes de chamar, tire a dúvida</h2>
-      </div>
-      <div class="faq">
-        <details class="reveal"><summary>Vocês atendem só São José dos Campos?</summary><p>A base é São José dos Campos, com foco forte em divulgação local na região, e atendimento para empresas de todo o Brasil de forma online.</p></details>
-        <details class="reveal"><summary>A IA responde sozinha no meu WhatsApp?</summary><p>Ela responde as dúvidas comuns, pergunta o que o cliente precisa e organiza o contato, com regras definidas junto com você e supervisão humana. Assuntos delicados e fechamento de venda continuam com você.</p></details>
-        <details class="reveal"><summary>Preciso contratar todos os serviços juntos?</summary><p>Não. No diagnóstico a gente define a frente certa para o seu momento. Tem empresa que precisa primeiro de tráfego local, outra de conteúdo, outra de parar de perder contato fora do horário.</p></details>
-        <details class="reveal"><summary>Quanto custa?</summary><p>Depende do tamanho da empresa e das frentes contratadas. Por isso o primeiro passo é a conversa de diagnóstico, sem compromisso, para montar uma proposta sob medida.</p></details>
-        <details class="reveal"><summary>Qual a diferença entre KF3, AVORA e Criativo Magnético?</summary><p>A KF3 Mundo Digital é a empresa mãe. A AVORA é o braço de serviços de sites e aplicativos. O Criativo Magnético é o produto educacional. E o Fábio Sousa N1 é a marca pessoal e embaixador da casa.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section>
-    <div class="wrap">
-      <div class="cta reveal">
-        <h2>Quer que eu analise sua empresa e te mostre onde você está perdendo cliente hoje?</h2>
-        <p>Me chama no WhatsApp da KF3 Mundo Digital. Se tiver interesse, me chama.</p>
-        <a class="btn" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20da%20KF3%20Mundo%20Digital.%20Se%20tiver%20interesse%2C%20me%20chama%20foi%20o%20que%20li%2C%20ent%C3%A3o%20estou%20chamando." target="_blank" rel="noopener">Chamar a KF3 no WhatsApp</a>
-      </div>
-    </div>
-  </section>
+<section class="final"><div class="wrap reveal"><p class="kicker">KF3 Mundo Digital</p>
+<h2>Quer saber onde sua empresa está perdendo cliente?</h2>
+<p class="sub" style="margin-inline:auto">Chama no WhatsApp da KF3. Se tiver interesse, me chama.</p>
+<a class="cta" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20quero%20saber%20onde%20minha%20empresa%20est%C3%A1%20perdendo%20cliente">Chamar a KF3 no WhatsApp →</a>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div>
-      <a class="logo" href="#inicio"><span class="logo-mark">KF3</span><span>KF3 Mundo Digital<small>São José dos Campos · Todo o Brasil</small></span></a>
-      <p style="margin-top:14px">Tecnologia, empreendedorismo e educação.<br>
-      <a href="mailto:kf3mundodigital@gmail.com">kf3mundodigital@gmail.com</a></p>
-    </div>
-    <nav aria-label="Links do rodapé">
-      <a href="#servicos">Serviços</a>
-      <a href="#ia-whatsapp">IA no WhatsApp</a>
-      <a href="#marcas">Casa de marcas</a>
-      <a href="https://www.instagram.com/kf3mundodigital" target="_blank" rel="noopener">Instagram @kf3mundodigital</a>
-      <a href="https://www.facebook.com/kf3mundodigital" target="_blank" rel="noopener">Facebook @kf3mundodigital</a>
-      <a href="https://wa.me/5512997822969" target="_blank" rel="noopener">WhatsApp KF3</a>
-    </nav>
-  </div>
-</footer>
-
-<a class="wa-float" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20da%20KF3%20Mundo%20Digital." target="_blank" rel="noopener" aria-label="Chamar a KF3 Mundo Digital no WhatsApp">
-  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.9 11.1 11.5 7.5 16 7.5s8.1 3.6 8.1 8.1-3.6 9.2-8.1 9.2zm4.5-6.9c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
-</a>
-
+<footer><div class="wrap">KF3 Mundo Digital · Tecnologia, empreendedorismo e educação · São José dos Campos e todo o Brasil<br>Atendimento com supervisão humana. Sem promessa de resultado garantido.</div></footer>
+<div class="fixed"><a class="cta" href="https://wa.me/5512997822969?text=Ol%C3%A1%2C%20quero%20conhecer%20a%20KF3%20Mundo%20Digital">Falar com a KF3 no WhatsApp</a></div>
 <script>
-(function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target);}});
-  },{threshold:.12});
-  els.forEach(function(e){io.observe(e)});
-})();
-</script>
-</body>
-</html>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{document.querySelector('.hero').style.backgroundPosition=`0 ${scrollY*.25}px`},{passive:true});
+</script></body></html>
