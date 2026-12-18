@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fabiosousan1.github.io/kf3-mundo-digital/sitemap.xml
